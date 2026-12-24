@@ -2,7 +2,7 @@
 
 A website, tenant payment page and owner's back office for an 18-room kost (boarding house) in Denpasar, Bali. It is built on one idea: what a tenant reads online is what they sign, and what they are billed is what the agreement says.
 
-Status: in final preparation for launch at [sarenmawar.com](https://sarenmawar.com).
+Status: live since December 2026 at [sarenmawar.com](https://sarenmawar.com).
 
 This repository presents the project. The source code is private.
 
@@ -10,7 +10,7 @@ This repository presents the project. The source code is private.
 
 | Location | How to rent |
 |:--|:--|
-| ![A map of Renon with the house and six nearby places, next to a list of distances](screenshots/location.webp) | ![The renting steps, starting with a message and a viewing before any payment](screenshots/renting.webp) |
+| ![A map of Renon with the house and nearby places, next to a list of distances](screenshots/location.webp) | ![The renting steps, starting with a message and a viewing before any payment](screenshots/renting.webp) |
 
 ## What it does
 
