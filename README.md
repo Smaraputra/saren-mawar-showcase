@@ -43,15 +43,11 @@ This repository presents the project. The source code is private.
 
 The names and rents in these two screenshots are made up. The owner's screens are in Indonesian, because that is the language the owner works in.
 
-### Built, not switched on yet
-
-Viewing and booking requests on the site itself. The owner approves first and offers a specific room, and only then can the visitor pay a booking fee, which becomes the deposit.
-
 ## What makes it different
 
 - **The agreement is the single source.** Every deadline, fee and rule the agreement fixes is kept in one place, and the pages, the calculator and the bills all read from it.
 - **The system proposes, the owner decides.** It calculates fines and deposit deductions. It never applies them by itself.
-- **No payment gateway, no gateway fee.** Tenants pay straight to the owner's own account, and the owner confirms each payment against the bank record.
+- **No payment gateway, no gateway fee.** Tenants pay by QRIS or bank transfer, and the system keeps the balance, the receipts and the arithmetic.
 - **Little personal data, and less over time.** Identity numbers are used once to fill in the agreement and are never stored. A former tenant's personal details are erased after a set period.
 - **Runs on ordinary shared hosting.** No separate services to rent or maintain.
 
@@ -69,9 +65,9 @@ To ask about a setup for your own kost, or about building something similar, get
 |:--|:--|
 | Server-rendered pages, no front-end framework | Fast on phones, and simple enough for shared hosting |
 | A private signed link instead of tenant accounts | Nothing to register or reset, and the link can be replaced at any time |
-| Transfers confirmed by the owner | No fee per payment, and no third party holding tenant data |
+| QRIS and bank transfer, without a payment gateway | No gateway fee, and no gateway holding tenant data |
 | Billing rules written separately, tests first | Money logic is checked without a database or a browser |
-| Bill status worked out from dates when read | A missed nightly job can delay a new bill, but never shows a wrong status for an existing one |
+| Bill status worked out from dates when read | A bill shows the right status for the day it is opened |
 
 Built with Laravel 13, PHP, Blade, Tailwind CSS v4 and MySQL. More than 300 automated tests cover the billing rules, payments, bookings and pages. Every release can be rolled back.
 
